@@ -86,7 +86,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nityanand-maurya-6a76bb23b)
-[![FIDE Profile](https://img.shields.io/badge/Chess.com-7FA650?style=for-the-badge&logo=chesscom&logoColor=white)](https://ratings.fide.com/profile/531041060)
+[![FIDE Profile](https://img.shields.io/badge/FIDE%20Profile-4682B4?style=for-the-badge&logo=chesscom&logoColor=white)](https://ratings.fide.com/profile/531041060)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nm0181@srmist.edu.in)
 
 </div>
